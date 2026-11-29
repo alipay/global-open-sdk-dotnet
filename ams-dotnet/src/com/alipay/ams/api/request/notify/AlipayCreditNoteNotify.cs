@@ -2,11 +2,11 @@ using com.alipay.ams.api.entities;
 
 namespace com.alipay.ams.api.request.notify
 {
-    // CREDIT_NOTE_RESULT payload; acknowledge separately with the standard Result envelope.
     public class AlipayCreditNoteNotify : AlipayNotify
     {
-        // Required creation request ID shared by all events; correlation, not delivery deduplication.
-        // Delivery deduplication uses outer notify_id, which is not a payload member.
+        /// <summary>Legacy payload notification ID. Current delivery deduplication uses notify_id in the outer envelope.</summary>
+        public string NotifyId { get; set; }
+        /// <summary>Merchant credit note creation request ID shared by all lifecycle events. Used for correlation; deduplicate deliveries with outer notify_id.</summary>
         public string CreditNoteRequestId { get; set; }
         public string CreditNoteNotificationType { get; set; }
         public string CustomerId { get; set; }
