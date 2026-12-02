@@ -14,7 +14,7 @@ public class AlipayCreateBindingSessionRequest : AMSRequest<AlipayCreateBindingS
 
         
 
-        public AlipayCreateBindingSessionRequest( string bindingRequestId , string userLoginId , AgenticAgentInfo agent , bool? authorizeOnBind , AgenticPaymentMethod paymentMethod , string purchaseType , AgenticMandate mandate , string countryCode , string redirectUrl , Env env)
+        public AlipayCreateBindingSessionRequest( string bindingRequestId , string userLoginId , AgenticSessionAgentInfo agent , bool? authorizeOnBind , AgenticBindingPaymentMethod paymentMethod , string purchaseType , AgenticMandate mandate , string redirectUrl , AgenticSessionEnv env , string userRegion , string bindingNotificationUrl)
         {
             this.BindingRequestId = bindingRequestId;
             this.UserLoginId = userLoginId;
@@ -23,21 +23,23 @@ public class AlipayCreateBindingSessionRequest : AMSRequest<AlipayCreateBindingS
             this.PaymentMethod = paymentMethod;
             this.PurchaseType = purchaseType;
             this.Mandate = mandate;
-            this.CountryCode = countryCode;
             this.RedirectUrl = redirectUrl;
             this.Env = env;
+            this.UserRegion = userRegion;
+            this.BindingNotificationUrl = bindingNotificationUrl;
         }
 
             public string BindingRequestId { get; set; }
             public string UserLoginId { get; set; }
-            public AgenticAgentInfo Agent { get; set; }
+            public AgenticSessionAgentInfo Agent { get; set; }
             public bool? AuthorizeOnBind { get; set; }
-            public AgenticPaymentMethod PaymentMethod { get; set; }
+            public AgenticBindingPaymentMethod PaymentMethod { get; set; }
             public string PurchaseType { get; set; }
             public AgenticMandate Mandate { get; set; }
-            public string CountryCode { get; set; }
             public string RedirectUrl { get; set; }
-            public Env Env { get; set; }
+            public AgenticSessionEnv Env { get; set; }
+            public string UserRegion { get; set; }
+            public string BindingNotificationUrl { get; set; }
 
         public override string GetRequestURI(){ return "/ams/api/v1/agenticPayment/createBindingSession"; } 
 

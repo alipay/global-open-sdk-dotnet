@@ -14,7 +14,7 @@ public class AlipayInquireAccountInfoRequest : AMSRequest<AlipayInquireAccountIn
 
         
 
-        public AlipayInquireAccountInfoRequest( string requestId , string userLoginId , AgenticAgentInfo agent , Env env)
+        public AlipayInquireAccountInfoRequest( string requestId , string userLoginId , AgenticAccountAgentInfo agent , AgenticAccountEnv env)
         {
             this.RequestId = requestId;
             this.UserLoginId = userLoginId;
@@ -24,8 +24,8 @@ public class AlipayInquireAccountInfoRequest : AMSRequest<AlipayInquireAccountIn
 
             public string RequestId { get; set; }
             public string UserLoginId { get; set; }
-            public AgenticAgentInfo Agent { get; set; }
-            public Env Env { get; set; }
+            public AgenticAccountAgentInfo Agent { get; set; }
+            public AgenticAccountEnv Env { get; set; }
 
         public override string GetRequestURI(){ return "/ams/api/v1/agenticPayment/inquireAccountInfo"; } 
 

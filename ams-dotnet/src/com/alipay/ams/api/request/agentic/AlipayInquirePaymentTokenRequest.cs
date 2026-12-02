@@ -14,7 +14,7 @@ public class AlipayInquirePaymentTokenRequest : AMSRequest<AlipayInquirePaymentT
 
         
 
-        public AlipayInquirePaymentTokenRequest( string paymentTokenRequestId , string userLoginId , AgenticAgentInfo agent , AgenticPaymentMethod paymentMethod , string mandateId , string metadata , Order order)
+        public AlipayInquirePaymentTokenRequest( string paymentTokenRequestId , string userLoginId , AgenticSessionAgentInfo agent , AgenticPaymentMethod paymentMethod , string mandateId , string metadata , AgenticTokenOrder order)
         {
             this.PaymentTokenRequestId = paymentTokenRequestId;
             this.UserLoginId = userLoginId;
@@ -27,11 +27,11 @@ public class AlipayInquirePaymentTokenRequest : AMSRequest<AlipayInquirePaymentT
 
             public string PaymentTokenRequestId { get; set; }
             public string UserLoginId { get; set; }
-            public AgenticAgentInfo Agent { get; set; }
+            public AgenticSessionAgentInfo Agent { get; set; }
             public AgenticPaymentMethod PaymentMethod { get; set; }
             public string MandateId { get; set; }
             public string Metadata { get; set; }
-            public Order Order { get; set; }
+            public AgenticTokenOrder Order { get; set; }
 
         public override string GetRequestURI(){ return "/ams/api/v1/agenticPayment/inquirePaymentToken"; } 
 

@@ -11,7 +11,7 @@ public class AgenticMandate
 
         
 
-        public AgenticMandate( string mandateId , AgenticMandateIntent intent , Order order)
+        public AgenticMandate( string mandateId , AgenticMandateIntent intent , AgenticSessionOrder order)
         {
             this.MandateId = mandateId;
             this.Intent = intent;
@@ -20,7 +20,7 @@ public class AgenticMandate
 
             public string MandateId { get; set; }
             public AgenticMandateIntent Intent { get; set; }
-            public Order Order { get; set; }
+            public AgenticSessionOrder Order { get; set; }
 
         
 
