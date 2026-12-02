@@ -11,7 +11,7 @@ public class CardLimitDetail
 
         
 
-        public CardLimitDetail( Amount perTransactionLimit , Limit dailyLimit , Limit monthlyLimit , Limit perCardLimit , string dailyLimitMax , string monthlyLimitMax , string perTransactionLimitMax , string perCardLimitMax)
+        public CardLimitDetail( Amount perTransactionLimit , Limit dailyLimit , Limit monthlyLimit , Limit perCardLimit , string dailyLimitMax , string monthlyLimitMax , string perTransactionLimitMax , string perCardLimitMax , int? perTransactionLimitUpliftPercent)
         {
             this.PerTransactionLimit = perTransactionLimit;
             this.DailyLimit = dailyLimit;
@@ -21,6 +21,7 @@ public class CardLimitDetail
             this.MonthlyLimitMax = monthlyLimitMax;
             this.PerTransactionLimitMax = perTransactionLimitMax;
             this.PerCardLimitMax = perCardLimitMax;
+            this.PerTransactionLimitUpliftPercent = perTransactionLimitUpliftPercent;
         }
 
             public Amount PerTransactionLimit { get; set; }
@@ -31,6 +32,7 @@ public class CardLimitDetail
             public string MonthlyLimitMax { get; set; }
             public string PerTransactionLimitMax { get; set; }
             public string PerCardLimitMax { get; set; }
+            public int? PerTransactionLimitUpliftPercent { get; set; }
 
         
 
