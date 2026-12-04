@@ -14,13 +14,15 @@ public class AlipayBillingSubscriptionCancelRequest : AMSRequest<AlipayBillingSu
 
         
 
-        public AlipayBillingSubscriptionCancelRequest( string subscriptionId , CancellationType cancellationType , string cancellationReason , BillingSubscriptionCancelCancellationDetails cancellationDetails , string prorationBehavior)
+        public AlipayBillingSubscriptionCancelRequest( string subscriptionId , CancellationType cancellationType , string cancellationReason , BillingSubscriptionCancelCancellationDetails cancellationDetails , string prorationBehavior , string isFullRefund , Amount refundAmount)
         {
             this.SubscriptionId = subscriptionId;
             this.CancellationType = cancellationType;
             this.CancellationReason = cancellationReason;
             this.CancellationDetails = cancellationDetails;
             this.ProrationBehavior = prorationBehavior;
+            this.IsFullRefund = isFullRefund;
+            this.RefundAmount = refundAmount;
         }
 
             public string SubscriptionId { get; set; }
@@ -28,6 +30,8 @@ public class AlipayBillingSubscriptionCancelRequest : AMSRequest<AlipayBillingSu
             public string CancellationReason { get; set; }
             public BillingSubscriptionCancelCancellationDetails CancellationDetails { get; set; }
             public string ProrationBehavior { get; set; }
+            public string IsFullRefund { get; set; }
+            public Amount RefundAmount { get; set; }
 
         public override string GetRequestURI(){ return "/ams/api/v1/billing/subscription/cancel"; } 
 
