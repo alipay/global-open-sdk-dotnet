@@ -14,7 +14,7 @@ public class AlipayCreateAuthenticationSessionRequest : AMSRequest<AlipayCreateA
 
         
 
-        public AlipayCreateAuthenticationSessionRequest( string authenticationRequestId , string userLoginId , AgenticAgentInfo agent , bool? bindOnAuthorize , AgenticPaymentMethod paymentMethod , string purchaseType , AgenticMandate mandate , string countryCode , string redirectUrl , Env env)
+        public AlipayCreateAuthenticationSessionRequest( string authenticationRequestId , string userLoginId , AgenticAgentInfo agent , bool? bindOnAuthorize , AgenticPaymentMethod paymentMethod , string purchaseType , AgenticMandate mandate , string redirectUrl , Env env , string userRegion , string authenticationNotificationUrl)
         {
             this.AuthenticationRequestId = authenticationRequestId;
             this.UserLoginId = userLoginId;
@@ -23,9 +23,10 @@ public class AlipayCreateAuthenticationSessionRequest : AMSRequest<AlipayCreateA
             this.PaymentMethod = paymentMethod;
             this.PurchaseType = purchaseType;
             this.Mandate = mandate;
-            this.CountryCode = countryCode;
             this.RedirectUrl = redirectUrl;
             this.Env = env;
+            this.UserRegion = userRegion;
+            this.AuthenticationNotificationUrl = authenticationNotificationUrl;
         }
 
             public string AuthenticationRequestId { get; set; }
@@ -35,9 +36,10 @@ public class AlipayCreateAuthenticationSessionRequest : AMSRequest<AlipayCreateA
             public AgenticPaymentMethod PaymentMethod { get; set; }
             public string PurchaseType { get; set; }
             public AgenticMandate Mandate { get; set; }
-            public string CountryCode { get; set; }
             public string RedirectUrl { get; set; }
             public Env Env { get; set; }
+            public string UserRegion { get; set; }
+            public string AuthenticationNotificationUrl { get; set; }
 
         public override string GetRequestURI(){ return "/ams/api/v1/agenticPayment/createAuthenticationSession"; } 
 

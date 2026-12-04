@@ -17,7 +17,7 @@ public class Merchant
 } 
 
 
-        public Merchant( string referenceMerchantId , string merchantMCC , string merchantName , string merchantDisplayName , Address merchantAddress , string merchantRegisterDate , Store store , MerchantType merchantType , int? numberOfTrades , AccountLastModified accountLastModified , string merchantUrl , string merchantCountryCode)
+        public Merchant( string referenceMerchantId , string merchantMCC , string merchantName , string merchantDisplayName , Address merchantAddress , string merchantRegisterDate , Store store , MerchantType merchantType , int? numberOfTrades , AccountLastModified accountLastModified , string merchantUrl , string merchantCountryCode , string merchantRegion)
         {
             this.ReferenceMerchantId = referenceMerchantId;
             this.MerchantMCC = merchantMCC;
@@ -31,6 +31,7 @@ public class Merchant
             this.AccountLastModified = accountLastModified;
             this.MerchantUrl = merchantUrl;
             this.MerchantCountryCode = merchantCountryCode;
+            this.MerchantRegion = merchantRegion;
         }
 
             public string ReferenceMerchantId { get; set; }
@@ -45,6 +46,7 @@ public class Merchant
             public AccountLastModified AccountLastModified { get; set; }
             public string MerchantUrl { get; set; }
             public string MerchantCountryCode { get; set; }
+            public string MerchantRegion { get; set; }
 
         
 
