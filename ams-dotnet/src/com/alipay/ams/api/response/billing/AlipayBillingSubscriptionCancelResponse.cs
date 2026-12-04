@@ -12,7 +12,7 @@ public class AlipayBillingSubscriptionCancelResponse : AMSResponse
 
         
 
-        public AlipayBillingSubscriptionCancelResponse( ResultInfo result , string subscriptionId , string status , string canceledAt , bool? cancelAtPeriodEnd , string creditNoteId , long? creditNoteAmount , string creditNoteCurrency)
+        public AlipayBillingSubscriptionCancelResponse( ResultInfo result , string subscriptionId , string status , string canceledAt , bool? cancelAtPeriodEnd , string creditNoteId , string creditNoteAmount , string creditNoteCurrency , List<string> creditNoteIds)
         {
             this.Result = result;
             this.SubscriptionId = subscriptionId;
@@ -22,6 +22,7 @@ public class AlipayBillingSubscriptionCancelResponse : AMSResponse
             this.CreditNoteId = creditNoteId;
             this.CreditNoteAmount = creditNoteAmount;
             this.CreditNoteCurrency = creditNoteCurrency;
+            this.CreditNoteIds = creditNoteIds;
         }
 
             public ResultInfo Result { get; set; }
@@ -30,8 +31,9 @@ public class AlipayBillingSubscriptionCancelResponse : AMSResponse
             public string CanceledAt { get; set; }
             public bool? CancelAtPeriodEnd { get; set; }
             public string CreditNoteId { get; set; }
-            public long? CreditNoteAmount { get; set; }
+            public string CreditNoteAmount { get; set; }
             public string CreditNoteCurrency { get; set; }
+            public List<string> CreditNoteIds { get; set; }
 
         
 
