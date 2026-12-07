@@ -36,6 +36,7 @@ public class Order
             this.CheckoutJwt = checkoutJwt;
         }
 
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public bool? SendReceipt { get; set; }
             public string ReferenceOrderId { get; set; }
             public string OrderDescription { get; set; }
