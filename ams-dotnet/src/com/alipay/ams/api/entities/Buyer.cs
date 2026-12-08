@@ -31,8 +31,11 @@ public class Buyer
             this.BusinessAddress = businessAddress;
         }
 
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public List<string> PreferredLocales { get; set; }
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string BusinessName { get; set; }
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string BuyerType { get; set; }
             public string ReferenceBuyerId { get; set; }
             public UserName BuyerName { get; set; }
