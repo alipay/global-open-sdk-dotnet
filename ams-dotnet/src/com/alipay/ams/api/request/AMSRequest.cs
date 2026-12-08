@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Text.Json;
 using com.alipay.ams.api.response;
@@ -14,7 +14,8 @@ namespace com.alipay.ams.api.request
         public virtual String BuildBody()
         {
             validate();
-            return JsonSerializer.Serialize(this, this.GetType(), JsonSerializerOptionsFactory.WriteNotIndented);
+            var body = JsonSerializer.Serialize(this, this.GetType(), JsonSerializerOptionsFactory.WriteNotIndented);
+            return PayDeclarationSerializer.Apply(GetRequestURI(), body);
         }
 
         public virtual void validate(){}
