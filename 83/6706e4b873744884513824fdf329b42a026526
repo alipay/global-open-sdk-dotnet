@@ -1,0 +1,20 @@
+ams-dotnet/src/com/alipay/ams/api/entities/MerchantSubscriptionInfo.cs
+  h_1d8ed0d44d1cfd 1-25
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayInvoiceCreateViewLinkRequest.cs
+  h_1d8ed0d44d1cfd 17,21-22,27-29
+ams-dotnet/src/com/alipay/ams/api/request/pay/AlipayPayRequest.cs
+  h_1d8ed0d44d1cfd 17,51,86
+ams-dotnet/src/com/alipay/ams/api/request/pay/AlipayPaymentSessionRequest.cs
+  h_1d8ed0d44d1cfd 17,55,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "836706e4b873744884513824fdf329b42a026526",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
