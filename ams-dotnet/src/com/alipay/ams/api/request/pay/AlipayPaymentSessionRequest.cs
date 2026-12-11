@@ -14,7 +14,7 @@ public class AlipayPaymentSessionRequest : AMSRequest<AlipayPaymentSessionRespon
 
         
 
-        public AlipayPaymentSessionRequest( FundTransferInfo fundTransferInfo , string merchantAccountId , string metadata , List<string> allowedPaymentMethodRegions , CustomizedInfo customizedInfo , Quote paymentQuote , Amount processingAmount , SubscriptionPlan subscriptionPlan , SubscriptionInfo subscriptionInfo , string userRegion , List<string> scopes , ProductCodeType productCode , string paymentRequestId , Order order , Amount paymentAmount , PaymentMethod paymentMethod , string paymentSessionExpiryTime , string paymentRedirectUrl , string paymentNotifyUrl , PaymentFactor paymentFactor , ExcludedPaymentMethod excludedPaymentMethod , SettlementStrategy settlementStrategy , bool? enableInstallmentCollection , CreditPayPlan creditPayPlan , string merchantRegion , Env env , AgreementInfo agreementInfo , RiskData riskData , string productScene , List<PaymentMethod> savedPaymentMethods , string locale , AvailablePaymentMethod availablePaymentMethod , string paymentExpiryTime , BillingSubscription subscription , AutomaticTax automaticTax , PaymentSessionInvoiceCreation invoiceCreation)
+        public AlipayPaymentSessionRequest( FundTransferInfo fundTransferInfo , string merchantAccountId , string metadata , List<string> allowedPaymentMethodRegions , CustomizedInfo customizedInfo , Quote paymentQuote , Amount processingAmount , SubscriptionPlan subscriptionPlan , SubscriptionInfo subscriptionInfo , string userRegion , List<string> scopes , ProductCodeType productCode , string paymentRequestId , Order order , Amount paymentAmount , PaymentMethod paymentMethod , string paymentSessionExpiryTime , string paymentRedirectUrl , string paymentNotifyUrl , PaymentFactor paymentFactor , ExcludedPaymentMethod excludedPaymentMethod , SettlementStrategy settlementStrategy , bool? enableInstallmentCollection , CreditPayPlan creditPayPlan , string merchantRegion , Env env , AgreementInfo agreementInfo , RiskData riskData , string productScene , List<PaymentMethod> savedPaymentMethods , string locale , AvailablePaymentMethod availablePaymentMethod , string paymentExpiryTime , BillingSubscription subscription , AutomaticTax automaticTax , PaymentSessionInvoiceCreation invoiceCreation , MerchantSubscriptionInfo merchantSubscriptionInfo)
         {
             this.FundTransferInfo = fundTransferInfo;
             this.MerchantAccountId = merchantAccountId;
@@ -52,6 +52,7 @@ public class AlipayPaymentSessionRequest : AMSRequest<AlipayPaymentSessionRespon
             this.Subscription = subscription;
             this.AutomaticTax = automaticTax;
             this.InvoiceCreation = invoiceCreation;
+            this.MerchantSubscriptionInfo = merchantSubscriptionInfo;
         }
 
             public FundTransferInfo FundTransferInfo { get; set; }
@@ -90,6 +91,7 @@ public class AlipayPaymentSessionRequest : AMSRequest<AlipayPaymentSessionRespon
             public BillingSubscription Subscription { get; set; }
             public AutomaticTax AutomaticTax { get; set; }
             public PaymentSessionInvoiceCreation InvoiceCreation { get; set; }
+            public MerchantSubscriptionInfo MerchantSubscriptionInfo { get; set; }
 
         public override string GetRequestURI(){ return "/ams/api/v1/payments/createPaymentSession"; } 
 
