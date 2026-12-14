@@ -29,6 +29,15 @@ public class {{classname}}{{#lambdas.DotNetParent}} {{classname}} {{serverUrl}} 
             {{/lambdas.skipResult}}
         {{/vars}}
 
+        {{#vendorExtensions.x-sdk-inline-pay}}
+        // Keep legacy pay bodies unchanged, while omitting absent inline-only inputs.
+        public override string BuildBody()
+        {
+            return com.alipay.ams.util.InlineSubscriptionPaySerialization.Normalize(
+                base.BuildBody(), Subscription != null);
+        }
+
+        {{/vendorExtensions.x-sdk-inline-pay}}
         {{#lambdas.DotNetParent}} {{classname}} {{serverUrl}} 3{{/lambdas.DotNetParent}}
 
     }

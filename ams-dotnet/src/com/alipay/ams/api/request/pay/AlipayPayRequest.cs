@@ -87,6 +87,13 @@ public class AlipayPayRequest : AMSRequest<AlipayPayResponse>
             public MerchantSubscriptionInfo MerchantSubscriptionInfo { get; set; }
             public InlinePaySubscription Subscription { get; set; }
 
+        // Keep legacy pay bodies unchanged, while omitting absent inline-only inputs.
+        public override string BuildBody()
+        {
+            return com.alipay.ams.util.InlineSubscriptionPaySerialization.Normalize(
+                base.BuildBody(), Subscription != null);
+        }
+
         public override string GetRequestURI(){ return "/ams/api/v1/payments/pay"; } 
 
 
