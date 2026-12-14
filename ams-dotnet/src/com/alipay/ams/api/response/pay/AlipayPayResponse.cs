@@ -12,7 +12,7 @@ public class AlipayPayResponse : AMSResponse
 
         
 
-        public AlipayPayResponse( Result result , Amount processingAmount , string paymentRequestId , string paymentId , Amount paymentAmount , string paymentData , Amount actualPaymentAmount , Quote paymentQuote , string paymentTime , string paymentCreateTime , string authExpiryTime , Amount nonGuaranteeCouponValue , string paymentActionForm , PspCustomerInfo pspCustomerInfo , ChallengeActionForm challengeActionForm , RedirectActionForm redirectActionForm , OrderCodeForm orderCodeForm , Amount grossSettlementAmount , Quote settlementQuote , string extendInfo , string normalUrl , string schemeUrl , string applinkUrl , string appIdentifier , PaymentResultInfo paymentResultInfo , AcquirerInfo acquirerInfo , PromotionResult[] promotionResult , string subscriptionId , string invoiceId , string status , string currentPeriodStart , string currentPeriodEnd)
+        public AlipayPayResponse( Result result , Amount processingAmount , string paymentRequestId , string paymentId , Amount paymentAmount , string paymentData , Amount actualPaymentAmount , Quote paymentQuote , string paymentTime , string paymentCreateTime , string authExpiryTime , Amount nonGuaranteeCouponValue , string paymentActionForm , PspCustomerInfo pspCustomerInfo , ChallengeActionForm challengeActionForm , RedirectActionForm redirectActionForm , OrderCodeForm orderCodeForm , Amount grossSettlementAmount , Quote settlementQuote , string extendInfo , string normalUrl , string schemeUrl , string applinkUrl , string appIdentifier , PaymentResultInfo paymentResultInfo , AcquirerInfo acquirerInfo , PromotionResult[] promotionResult , string subscriptionId , string invoiceId , string status , string currentPeriodStart , string currentPeriodEnd , InlineCreatedSubscription subscription , string paymentStatus)
         {
             this.Result = result;
             this.ProcessingAmount = processingAmount;
@@ -46,6 +46,8 @@ public class AlipayPayResponse : AMSResponse
             this.Status = status;
             this.CurrentPeriodStart = currentPeriodStart;
             this.CurrentPeriodEnd = currentPeriodEnd;
+            this.Subscription = subscription;
+            this.PaymentStatus = paymentStatus;
         }
 
             public Result Result { get; set; }
@@ -80,6 +82,8 @@ public class AlipayPayResponse : AMSResponse
             public string Status { get; set; }
             public string CurrentPeriodStart { get; set; }
             public string CurrentPeriodEnd { get; set; }
+            public InlineCreatedSubscription Subscription { get; set; }
+            public string PaymentStatus { get; set; }
 
         
 
