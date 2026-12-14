@@ -33,7 +33,6 @@ public class InlinePaySubscription
             public string CustomerId { get; set; }
             [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string CustomerEmail { get; set; }
-            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public List<InlineSubscriptionPriceItem> PriceItems { get; set; }
             public InlineSubscriptionTrialSettings TrialSettings { get; set; }
             [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
