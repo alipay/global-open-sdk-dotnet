@@ -14,7 +14,7 @@ public class AlipayPayRequest : AMSRequest<AlipayPayResponse>
 
         
 
-        public AlipayPayRequest( FundTransferInfo fundTransferInfo , string metadata , CustomizedInfo customizedInfo , Quote paymentQuote , AgreementInfo agreementInfo , SubscriptionInfo subscriptionInfo , Amount processingAmount , ProductCodeType productCode , string paymentRequestId , Order order , Amount paymentAmount , PaymentMethod paymentMethod , string paymentExpiryTime , string paymentRedirectUrl , string paymentNotifyUrl , PaymentFactor paymentFactor , SettlementStrategy settlementStrategy , CreditPayPlan creditPayPlan , string appId , string merchantRegion , string userRegion , Env env , PaymentMethod payToMethod , bool? isAuthorization , Merchant merchant , PaymentVerificationData paymentVerificationData , string extendInfo , string merchantAccountId , bool? dualOfflinePayment , string subscriptionId , string locale , PayInvoiceCreation invoiceCreation , MerchantSubscriptionInfo merchantSubscriptionInfo)
+        public AlipayPayRequest( FundTransferInfo fundTransferInfo , string metadata , CustomizedInfo customizedInfo , Quote paymentQuote , AgreementInfo agreementInfo , SubscriptionInfo subscriptionInfo , Amount processingAmount , ProductCodeType productCode , string paymentRequestId , Order order , Amount paymentAmount , PaymentMethod paymentMethod , string paymentExpiryTime , string paymentRedirectUrl , string paymentNotifyUrl , PaymentFactor paymentFactor , SettlementStrategy settlementStrategy , CreditPayPlan creditPayPlan , string appId , string merchantRegion , string userRegion , Env env , PaymentMethod payToMethod , bool? isAuthorization , Merchant merchant , PaymentVerificationData paymentVerificationData , string extendInfo , string merchantAccountId , bool? dualOfflinePayment , string subscriptionId , string locale , PayInvoiceCreation invoiceCreation , MerchantSubscriptionInfo merchantSubscriptionInfo , InlinePaySubscription subscription)
         {
             this.FundTransferInfo = fundTransferInfo;
             this.Metadata = metadata;
@@ -49,6 +49,7 @@ public class AlipayPayRequest : AMSRequest<AlipayPayResponse>
             this.Locale = locale;
             this.InvoiceCreation = invoiceCreation;
             this.MerchantSubscriptionInfo = merchantSubscriptionInfo;
+            this.Subscription = subscription;
         }
 
             public FundTransferInfo FundTransferInfo { get; set; }
@@ -84,6 +85,14 @@ public class AlipayPayRequest : AMSRequest<AlipayPayResponse>
             public string Locale { get; set; }
             public PayInvoiceCreation InvoiceCreation { get; set; }
             public MerchantSubscriptionInfo MerchantSubscriptionInfo { get; set; }
+            public InlinePaySubscription Subscription { get; set; }
+
+        // Keep legacy pay bodies unchanged, while omitting absent inline-only inputs.
+        public override string BuildBody()
+        {
+            return com.alipay.ams.util.InlineSubscriptionPaySerialization.Normalize(
+                base.BuildBody(), Subscription != null);
+        }
 
         public override string GetRequestURI(){ return "/ams/api/v1/payments/pay"; } 
 

@@ -18,10 +18,26 @@ public class {{classname}}{{#lambdas.DotNetParent}} {{classname}} {{serverUrl}} 
             {{#isNullable}}
             [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             {{/isNullable}}
+            {{^isNullable}}
+            {{#vendorExtensions.x-sdk-go-field-type}}
+            {{#vendorExtensions.x-sdk-omit-if-null}}
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
+            {{/vendorExtensions.x-sdk-omit-if-null}}
+            {{/vendorExtensions.x-sdk-go-field-type}}
+            {{/isNullable}}
             public {{#lambdas.specificList}} {{name}} | {{{dataType}}} | {{classname}} {{/lambdas.specificList}} {{name}} { get; set; }
             {{/lambdas.skipResult}}
         {{/vars}}
 
+        {{#vendorExtensions.x-sdk-inline-pay}}
+        // Keep legacy pay bodies unchanged, while omitting absent inline-only inputs.
+        public override string BuildBody()
+        {
+            return com.alipay.ams.util.InlineSubscriptionPaySerialization.Normalize(
+                base.BuildBody(), Subscription != null);
+        }
+
+        {{/vendorExtensions.x-sdk-inline-pay}}
         {{#lambdas.DotNetParent}} {{classname}} {{serverUrl}} 3{{/lambdas.DotNetParent}}
 
     }
