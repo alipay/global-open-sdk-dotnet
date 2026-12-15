@@ -1,0 +1,20 @@
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayTaxCreateTransactionRequest.cs
+  h_1d8ed0d44d1cfd 1-38
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayTaxReverseTransactionRequest.cs
+  h_1d8ed0d44d1cfd 1-40
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayTaxCreateTransactionResponse.cs
+  h_1d8ed0d44d1cfd 1-32
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayTaxReverseTransactionResponse.cs
+  h_1d8ed0d44d1cfd 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "67cbf58e8ea37e0705cbbdb48424b50db1e54f5a",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
