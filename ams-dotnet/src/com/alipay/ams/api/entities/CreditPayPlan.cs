@@ -25,6 +25,7 @@ public class CreditPayPlan
             public string Interval { get; set; }
             public CreditPayFeeType CreditPayFeeType { get; set; }
             public int? FeePercentage { get; set; }
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public List<int?> FilteredInstallmentPeriods { get; set; }
             public string InterestRate { get; set; }
 

@@ -23,7 +23,6 @@ public class AlipayInquireDirectPaymentRequest : AMSRequest<AlipayInquireDirectP
 
             public string PaymentId { get; set; }
             public string PaymentRequestId { get; set; }
-            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string MerchantAccountId { get; set; }
 
         public override string GetRequestURI(){ return "/ams/api/v1/aba/funds/inquireDirectPayment"; } 
