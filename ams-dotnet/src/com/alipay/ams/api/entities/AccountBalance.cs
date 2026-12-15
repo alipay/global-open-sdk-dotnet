@@ -24,6 +24,7 @@ public class AccountBalance
             public Amount AvailableBalance { get; set; }
             public Amount FrozenBalance { get; set; }
             public Amount TotalBalance { get; set; }
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string AccountNo { get; set; }
 
         
