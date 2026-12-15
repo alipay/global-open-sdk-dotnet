@@ -26,6 +26,21 @@ public class SafeEnumConverterFactory : JsonConverterFactory
     {
         public override T Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
         {
+            if (typeof(T) == typeof(com.alipay.ams.api.entities.TransactionStatusType))
+            {
+                if (reader.TokenType == JsonTokenType.String)
+                {
+                    var value = reader.GetString();
+                    foreach (var name in Enum.GetNames(typeof(T)))
+                    {
+                        if (string.Equals(name, value, StringComparison.OrdinalIgnoreCase))
+                            return (T)Enum.Parse(typeof(T), name);
+                    }
+                }
+
+                return (T)Enum.ToObject(typeof(T), -1);
+            }
+
             try
             {
                 if (reader.TokenType == JsonTokenType.String)
