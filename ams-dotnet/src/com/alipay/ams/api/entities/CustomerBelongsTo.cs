@@ -36,5 +36,7 @@ public enum CustomerBelongsTo
             EASYPAISA,
             DIRECTDEBIT_YAPILY,
             ANTOM_BIZ_ACCOUNT,
+            WECHATPAY,
+            WECHATPAY_HK,
     }
 }
