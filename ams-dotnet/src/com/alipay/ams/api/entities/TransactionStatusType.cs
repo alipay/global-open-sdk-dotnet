@@ -11,5 +11,6 @@ public enum TransactionStatusType
             PROCESSING,
             CANCELLED,
             PENDING,
+            AUTHED_EXPIRED,
     }
 }

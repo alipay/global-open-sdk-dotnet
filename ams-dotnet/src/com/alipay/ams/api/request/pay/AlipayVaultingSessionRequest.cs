@@ -14,7 +14,7 @@ public class AlipayVaultingSessionRequest : AMSRequest<AlipayVaultingSessionResp
 
         
 
-        public AlipayVaultingSessionRequest( string paymentMethodType , string vaultingRequestId , string vaultingNotificationUrl , string redirectUrl , string merchantRegion , bool? is3DSAuthentication , Dictionary<string, Object> paymentMethodMetaData)
+        public AlipayVaultingSessionRequest( string paymentMethodType , string vaultingRequestId , string vaultingNotificationUrl , string redirectUrl , string merchantRegion , bool? is3DSAuthentication , Dictionary<string, Object> paymentMethodMetaData , string productScene)
         {
             this.PaymentMethodType = paymentMethodType;
             this.VaultingRequestId = vaultingRequestId;
@@ -23,6 +23,7 @@ public class AlipayVaultingSessionRequest : AMSRequest<AlipayVaultingSessionResp
             this.MerchantRegion = merchantRegion;
             this.Is3DSAuthentication = is3DSAuthentication;
             this.PaymentMethodMetaData = paymentMethodMetaData;
+            this.ProductScene = productScene;
         }
 
             public string PaymentMethodType { get; set; }
@@ -32,6 +33,8 @@ public class AlipayVaultingSessionRequest : AMSRequest<AlipayVaultingSessionResp
             public string MerchantRegion { get; set; }
             public bool? Is3DSAuthentication { get; set; }
             public Dictionary<string, Object> PaymentMethodMetaData { get; set; }
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
+            public string ProductScene { get; set; }
 
         public override string GetRequestURI(){ return "/ams/api/v1/vaults/createVaultingSession"; } 
 
