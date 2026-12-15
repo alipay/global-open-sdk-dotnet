@@ -71,7 +71,6 @@ public class CardPaymentMethodDetail
             /// <summary>
             /// Stable fingerprint for the same card and merchant: 64 lowercase hexadecimal characters. Returned on success when card details are available; otherwise omitted, never null.
             /// </summary>
-            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string Fingerprint { get; set; }
             public string AuthenticationFlow { get; set; }
             /// <summary>
@@ -103,6 +102,7 @@ public class CardPaymentMethodDetail
             /// <summary>
             /// Card BIN: the first six or eight digits, up to eight characters.
             /// </summary>
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string CardBin { get; set; }
 
         
