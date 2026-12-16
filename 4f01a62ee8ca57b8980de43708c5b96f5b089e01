@@ -1,0 +1,19 @@
+ams-dotnet/src/com/alipay/ams/api/entities/CardPaymentMethodDetail.cs
+  s_42bd78477bdbde::t_73c02ddd9f214c 105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4f01a62ee8ca57b8980de43708c5b96f5b089e01",
+  "prompts": {},
+  "sessions": {
+    "s_42bd78477bdbde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27885-ec55-7653-b897-79951333cad2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}

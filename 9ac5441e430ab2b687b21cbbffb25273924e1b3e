@@ -1,0 +1,26 @@
+ams-dotnet/src/com/alipay/ams/api/entities/CardPaymentMethodDetail.cs
+  h_1d8ed0d44d1cfd 14,53,71-74,77-79,87-89,103-106
+ams-dotnet/src/com/alipay/ams/api/entities/PaymentResultInfo.cs
+  h_1d8ed0d44d1cfd 50-53
+ams-dotnet/src/com/alipay/ams/api/entities/TransactionStatusType.cs
+  h_1d8ed0d44d1cfd 14
+ams-dotnet/src/com/alipay/ams/api/request/aba/AlipayInquireDirectPaymentRequest.cs
+  h_1d8ed0d44d1cfd 17,21,26-27
+ams-dotnet/src/com/alipay/ams/api/request/aba/AlipayInquireDirectRefundRequest.cs
+  h_1d8ed0d44d1cfd 17,21,26-27
+ams-dotnet/src/com/alipay/ams/api/request/pay/AlipayVaultingSessionRequest.cs
+  h_1d8ed0d44d1cfd 17,26,36-37
+ams-dotnet/src/com/alipay/ams/util/SafeEnumConverterFactory.cs
+  h_1d8ed0d44d1cfd 29-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9ac5441e430ab2b687b21cbbffb25273924e1b3e",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
