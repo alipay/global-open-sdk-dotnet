@@ -11,7 +11,12 @@ public class Buyer
 
         
 
-        public Buyer( List<string> preferredLocales , string businessName , string buyerType , string referenceBuyerId , UserName buyerName , string buyerPhoneNo , string buyerEmail , string buyerRegistrationTime , bool? isAccountVerified , int? successfulOrderCount , string buyerPhoneNoContryCode , Amount successfulOrderAmount , string dateOfLastPaidPurchase , string dateOfFirstPaidPurchase , List<BuyerTaxId> taxIds , Address businessAddress)
+        // Preserve the existing sixteen-field positional constructor.
+        public Buyer( List<string> preferredLocales , string businessName , string buyerType , string referenceBuyerId , UserName buyerName , string buyerPhoneNo , string buyerEmail , string buyerRegistrationTime , bool? isAccountVerified , int? successfulOrderCount , string buyerPhoneNoContryCode , Amount successfulOrderAmount , string dateOfLastPaidPurchase , string dateOfFirstPaidPurchase , List<BuyerTaxId> taxIds , Address businessAddress) : this(preferredLocales, businessName, buyerType, referenceBuyerId, buyerName, buyerPhoneNo, buyerEmail, buyerRegistrationTime, isAccountVerified, successfulOrderCount, buyerPhoneNoContryCode, successfulOrderAmount, dateOfLastPaidPurchase, dateOfFirstPaidPurchase, taxIds, businessAddress, null)
+        {
+        }
+
+        public Buyer( List<string> preferredLocales , string businessName , string buyerType , string referenceBuyerId , UserName buyerName , string buyerPhoneNo , string buyerEmail , string buyerRegistrationTime , bool? isAccountVerified , int? successfulOrderCount , string buyerPhoneNoContryCode , Amount successfulOrderAmount , string dateOfLastPaidPurchase , string dateOfFirstPaidPurchase , List<BuyerTaxId> taxIds , Address businessAddress , string billingCustomerId)
         {
             this.PreferredLocales = preferredLocales;
             this.BusinessName = businessName;
@@ -29,6 +34,7 @@ public class Buyer
             this.DateOfFirstPaidPurchase = dateOfFirstPaidPurchase;
             this.TaxIds = taxIds;
             this.BusinessAddress = businessAddress;
+            this.BillingCustomerId = billingCustomerId;
         }
 
             [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
@@ -50,6 +56,8 @@ public class Buyer
             public string DateOfFirstPaidPurchase { get; set; }
             public List<BuyerTaxId> TaxIds { get; set; }
             public Address BusinessAddress { get; set; }
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
+            public string BillingCustomerId { get; set; }
 
         
 
