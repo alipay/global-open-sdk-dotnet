@@ -68,14 +68,8 @@ public class CardPaymentMethodDetail
             public string Last4 { get; set; }
             public string PaymentMethodDetailMetadata { get; set; }
             public string MaskedCardNo { get; set; }
-            /// <summary>
-            /// Stable fingerprint for the same card and merchant: 64 lowercase hexadecimal characters. Returned on success when card details are available; otherwise omitted, never null.
-            /// </summary>
             public string Fingerprint { get; set; }
             public string AuthenticationFlow { get; set; }
-            /// <summary>
-            /// Card funding type: DEBIT, CREDIT, PREPAID, or CHARGE. Unknown funding returns null. Consumers must tolerate null and future strings.
-            /// </summary>
             public string Funding { get; set; }
             public string AvsResultRaw { get; set; }
             public string CvvResultRaw { get; set; }
@@ -83,9 +77,6 @@ public class CardPaymentMethodDetail
             public string IssuerName { get; set; }
             public string IssuingCountry { get; set; }
             public string LastFour { get; set; }
-            /// <summary>
-            /// Cardholder name. First and last names can be null when only a full name is provided.
-            /// </summary>
             public UserName CardholderName { get; set; }
             public string Cvv { get; set; }
             public string DateOfBirth { get; set; }
@@ -99,9 +90,6 @@ public class CardPaymentMethodDetail
             public string ScaExemptionIndicator { get; set; }
             public string EnableAuthenticationUpgrade { get; set; }
             public MpiData MpiData { get; set; }
-            /// <summary>
-            /// Card BIN: the first six or eight digits, up to eight characters.
-            /// </summary>
             [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string CardBin { get; set; }
 
