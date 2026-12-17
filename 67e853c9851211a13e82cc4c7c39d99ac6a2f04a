@@ -1,0 +1,14 @@
+ams-dotnet/src/com/alipay/ams/api/entities/CustomerBelongsTo.cs
+  h_1d8ed0d44d1cfd 39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "67e853c9851211a13e82cc4c7c39d99ac6a2f04a",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}

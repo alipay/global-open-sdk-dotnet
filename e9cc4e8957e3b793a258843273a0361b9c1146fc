@@ -1,0 +1,22 @@
+ams-dotnet/src/com/alipay/ams/api/entities/AgenticBindCard.cs
+  h_1d8ed0d44d1cfd 1-33
+ams-dotnet/src/com/alipay/ams/api/entities/AgenticBindPaymentMethod.cs
+  h_1d8ed0d44d1cfd 1-27
+ams-dotnet/src/com/alipay/ams/api/entities/AgenticBindPaymentMethodDetail.cs
+  h_1d8ed0d44d1cfd 1-27
+ams-dotnet/src/com/alipay/ams/api/request/agentic/AlipayBindPaymentMethodRequest.cs
+  h_1d8ed0d44d1cfd 1-43
+ams-dotnet/src/com/alipay/ams/api/response/agentic/AlipayBindPaymentMethodResponse.cs
+  h_1d8ed0d44d1cfd 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e9cc4e8957e3b793a258843273a0361b9c1146fc",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
