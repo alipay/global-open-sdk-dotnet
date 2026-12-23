@@ -52,6 +52,45 @@ public class AlipayPayRequest : AMSRequest<AlipayPayResponse>
             this.Subscription = subscription;
         }
 
+        public AlipayPayRequest( FundTransferInfo fundTransferInfo , string metadata , CustomizedInfo customizedInfo , Quote paymentQuote , AgreementInfo agreementInfo , SubscriptionInfo subscriptionInfo , Amount processingAmount , ProductCodeType productCode , string paymentRequestId , Order order , Amount paymentAmount , PaymentMethod paymentMethod , string paymentExpiryTime , string paymentRedirectUrl , string paymentNotifyUrl , PaymentFactor paymentFactor , SettlementStrategy settlementStrategy , CreditPayPlan creditPayPlan , string appId , string merchantRegion , string userRegion , Env env , PaymentMethod payToMethod , bool? isAuthorization , Merchant merchant , PaymentVerificationData paymentVerificationData , string extendInfo , string merchantAccountId , bool? dualOfflinePayment , string subscriptionId , string locale , PayInvoiceCreation invoiceCreation , MerchantSubscriptionInfo merchantSubscriptionInfo , InlinePaySubscription subscription , bool? enableInstallmentCollection)
+        {
+            this.FundTransferInfo = fundTransferInfo;
+            this.Metadata = metadata;
+            this.CustomizedInfo = customizedInfo;
+            this.PaymentQuote = paymentQuote;
+            this.AgreementInfo = agreementInfo;
+            this.SubscriptionInfo = subscriptionInfo;
+            this.ProcessingAmount = processingAmount;
+            this.ProductCode = productCode;
+            this.PaymentRequestId = paymentRequestId;
+            this.Order = order;
+            this.PaymentAmount = paymentAmount;
+            this.PaymentMethod = paymentMethod;
+            this.PaymentExpiryTime = paymentExpiryTime;
+            this.PaymentRedirectUrl = paymentRedirectUrl;
+            this.PaymentNotifyUrl = paymentNotifyUrl;
+            this.PaymentFactor = paymentFactor;
+            this.SettlementStrategy = settlementStrategy;
+            this.CreditPayPlan = creditPayPlan;
+            this.AppId = appId;
+            this.MerchantRegion = merchantRegion;
+            this.UserRegion = userRegion;
+            this.Env = env;
+            this.PayToMethod = payToMethod;
+            this.IsAuthorization = isAuthorization;
+            this.Merchant = merchant;
+            this.PaymentVerificationData = paymentVerificationData;
+            this.ExtendInfo = extendInfo;
+            this.MerchantAccountId = merchantAccountId;
+            this.DualOfflinePayment = dualOfflinePayment;
+            this.SubscriptionId = subscriptionId;
+            this.Locale = locale;
+            this.InvoiceCreation = invoiceCreation;
+            this.MerchantSubscriptionInfo = merchantSubscriptionInfo;
+            this.Subscription = subscription;
+            this.EnableInstallmentCollection = enableInstallmentCollection;
+        }
+
             public FundTransferInfo FundTransferInfo { get; set; }
             public string Metadata { get; set; }
             public CustomizedInfo CustomizedInfo { get; set; }
@@ -86,6 +125,7 @@ public class AlipayPayRequest : AMSRequest<AlipayPayResponse>
             public PayInvoiceCreation InvoiceCreation { get; set; }
             public MerchantSubscriptionInfo MerchantSubscriptionInfo { get; set; }
             public InlinePaySubscription Subscription { get; set; }
+            public bool? EnableInstallmentCollection { get; set; }
 
         // Keep legacy pay bodies unchanged, while omitting absent inline-only inputs.
         public override string BuildBody()
