@@ -11,11 +11,6 @@ public class Buyer
 
         
 
-        // Preserve the existing sixteen-field positional constructor.
-        public Buyer( List<string> preferredLocales , string businessName , string buyerType , string referenceBuyerId , UserName buyerName , string buyerPhoneNo , string buyerEmail , string buyerRegistrationTime , bool? isAccountVerified , int? successfulOrderCount , string buyerPhoneNoContryCode , Amount successfulOrderAmount , string dateOfLastPaidPurchase , string dateOfFirstPaidPurchase , List<BuyerTaxId> taxIds , Address businessAddress) : this(preferredLocales, businessName, buyerType, referenceBuyerId, buyerName, buyerPhoneNo, buyerEmail, buyerRegistrationTime, isAccountVerified, successfulOrderCount, buyerPhoneNoContryCode, successfulOrderAmount, dateOfLastPaidPurchase, dateOfFirstPaidPurchase, taxIds, businessAddress, null)
-        {
-        }
-
         public Buyer( List<string> preferredLocales , string businessName , string buyerType , string referenceBuyerId , UserName buyerName , string buyerPhoneNo , string buyerEmail , string buyerRegistrationTime , bool? isAccountVerified , int? successfulOrderCount , string buyerPhoneNoContryCode , Amount successfulOrderAmount , string dateOfLastPaidPurchase , string dateOfFirstPaidPurchase , List<BuyerTaxId> taxIds , Address businessAddress , string billingCustomerId)
         {
             this.PreferredLocales = preferredLocales;
