@@ -11,7 +11,7 @@ public class Product
 
         
 
-        public Product( string productId , string productRequestId , string name , string type , string description , List<string> images , string unitLabel , string metadata , bool? active , string createdAt , string deactivatedAt , string updatedAt)
+        public Product( string productId , string productRequestId , string name , string type , string description , List<string> images , string unitLabel , Dictionary<string, Object> metadata , bool? active , string createdAt , string deactivatedAt , string updatedAt)
         {
             this.ProductId = productId;
             this.ProductRequestId = productRequestId;
@@ -34,7 +34,7 @@ public class Product
             public string Description { get; set; }
             public List<string> Images { get; set; }
             public string UnitLabel { get; set; }
-            public string Metadata { get; set; }
+            public Dictionary<string, Object> Metadata { get; set; }
             public bool? Active { get; set; }
             public string CreatedAt { get; set; }
             public string DeactivatedAt { get; set; }
