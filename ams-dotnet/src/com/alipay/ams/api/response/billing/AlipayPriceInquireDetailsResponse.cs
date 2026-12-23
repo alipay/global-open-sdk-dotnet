@@ -12,7 +12,7 @@ public class AlipayPriceInquireDetailsResponse : AMSResponse
 
         
 
-        public AlipayPriceInquireDetailsResponse( Result result , string priceId , string productId , string name , string pricingModel , string usageType , string unitLabel , string meterId , Amount unitAmount , RecurringSettings recurring , bool? active , long? includedQuantity , string tiersMode , List<Tier> tiers , string metadata , string createdAt , string deactivatedAt , string updatedAt , bool? defaultPrice)
+        public AlipayPriceInquireDetailsResponse( Result result , string priceId , string productId , string name , string pricingModel , string usageType , string unitLabel , string meterId , Amount unitAmount , RecurringSettings recurring , bool? active , long? includedQuantity , string tiersMode , List<Tier> tiers , Dictionary<string, Object> metadata , string createdAt , string deactivatedAt , string updatedAt , bool? defaultPrice)
         {
             this.Result = result;
             this.PriceId = priceId;
@@ -49,7 +49,7 @@ public class AlipayPriceInquireDetailsResponse : AMSResponse
             public long? IncludedQuantity { get; set; }
             public string TiersMode { get; set; }
             public List<Tier> Tiers { get; set; }
-            public string Metadata { get; set; }
+            public Dictionary<string, Object> Metadata { get; set; }
             public string CreatedAt { get; set; }
             public string DeactivatedAt { get; set; }
             public string UpdatedAt { get; set; }

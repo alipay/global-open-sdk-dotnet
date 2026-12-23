@@ -12,7 +12,7 @@ public class AlipayProductInquireDetailsResponse : AMSResponse
 
         
 
-        public AlipayProductInquireDetailsResponse( Result result , string productId , string name , string type , string description , List<string> images , string unitLabel , Dictionary<string, Object> metadata , bool? active , string createdAt , string deactivatedAt , string updatedAt , List<ProductDefaultPrice> prices , string productRequestId)
+        public AlipayProductInquireDetailsResponse( Result result , string productId , string name , string type , string description , List<string> images , string unitLabel , Dictionary<string, Object> metadata , bool? active , string createdAt , string deactivatedAt , string updatedAt , List<Price> prices , string productRequestId)
         {
             this.Result = result;
             this.ProductId = productId;
@@ -42,7 +42,7 @@ public class AlipayProductInquireDetailsResponse : AMSResponse
             public string CreatedAt { get; set; }
             public string DeactivatedAt { get; set; }
             public string UpdatedAt { get; set; }
-            public List<ProductDefaultPrice> Prices { get; set; }
+            public List<Price> Prices { get; set; }
             public string ProductRequestId { get; set; }
 
         
