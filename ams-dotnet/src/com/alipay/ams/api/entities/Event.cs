@@ -21,6 +21,9 @@ public class Event
             public string IdempotencyKey { get; set; }
             public long? EventTimestamp { get; set; }
             public EventPayload Payload { get; set; }
+            /// <summary>Send SUBSCRIPTION for every event.</summary>
+            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
+            public string UsageScenario { get; set; }
 
         
 
