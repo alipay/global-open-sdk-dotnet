@@ -11,14 +11,14 @@ public class MeterAlertPaginator
 
         
 
-        public MeterAlertPaginator( int? totalItems , int? currentPage , int? pageSize)
+        public MeterAlertPaginator( long? totalItems , int? currentPage , int? pageSize)
         {
             this.TotalItems = totalItems;
             this.CurrentPage = currentPage;
             this.PageSize = pageSize;
         }
 
-            public int? TotalItems { get; set; }
+            public long? TotalItems { get; set; }
             public int? CurrentPage { get; set; }
             public int? PageSize { get; set; }
 
