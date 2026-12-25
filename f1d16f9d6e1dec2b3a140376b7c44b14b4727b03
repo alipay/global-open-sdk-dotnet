@@ -1,0 +1,14 @@
+ams-dotnet/src/com/alipay/ams/api/request/pay/AlipayPayRequest.cs
+  h_1d8ed0d44d1cfd 55-93,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f1d16f9d6e1dec2b3a140376b7c44b14b4727b03",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
