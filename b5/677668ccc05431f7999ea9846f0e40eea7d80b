@@ -1,0 +1,71 @@
+ams-dotnet/src/com/alipay/ams/api/entities/MeterAdjustmentInvoiceItem.cs
+  s_94b2027ac2a6d6::t_b7dc767ec9d55a 1-27
+ams-dotnet/src/com/alipay/ams/api/entities/MeterAlert.cs
+  s_94b2027ac2a6d6::t_b7fac16d0bac22 1-51
+ams-dotnet/src/com/alipay/ams/api/entities/MeterAlertPaginator.cs
+  s_94b2027ac2a6d6::t_ef2bf6495622dd 1-29
+ams-dotnet/src/com/alipay/ams/api/entities/MeterAlertTriggered.cs
+  s_94b2027ac2a6d6::t_1817d652cd66b9 1-22
+ams-dotnet/src/com/alipay/ams/api/entities/MeterAlertTriggeredPayload.cs
+  s_94b2027ac2a6d6::t_e458d51ad50618 1-13
+ams-dotnet/src/com/alipay/ams/api/entities/MeterEventCancel.cs
+  s_94b2027ac2a6d6::t_fb70d6a9bb7430 1-25
+ams-dotnet/src/com/alipay/ams/api/entities/MeterEventReceipt.cs
+  s_94b2027ac2a6d6::t_eb409d7efd4977 1-33
+ams-dotnet/src/com/alipay/ams/api/entities/MeterEventSummary.cs
+  s_94b2027ac2a6d6::t_bd91c170ea5a9f 1-33
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterActivateAlertRequest.cs
+  s_94b2027ac2a6d6::t_6711ef7cda3e8c 1-29
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterArchiveAlertRequest.cs
+  s_94b2027ac2a6d6::t_3c9e3ad4d266cf 1-29
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterCreateAlertRequest.cs
+  s_94b2027ac2a6d6::t_58dd173b894b40 1-41
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterDeactivateAlertRequest.cs
+  s_94b2027ac2a6d6::t_ca81209557f6f8 1-29
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterEventAdjustmentCreateRequest.cs
+  s_94b2027ac2a6d6::t_c17cc2d4394277 1-37
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterEventCreateRequest.cs
+  s_94b2027ac2a6d6::t_b5c9d3e6fafdd3 1-37
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterEventSummaryInquireListRequest.cs
+  s_94b2027ac2a6d6::t_3401bcbdba4f51 1-43
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterInquireAlertDetailRequest.cs
+  s_94b2027ac2a6d6::t_9792fb882ced00 1-29
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipayMeterInquireAlertListRequest.cs
+  s_94b2027ac2a6d6::t_3d1d0c223e207d 1-41
+ams-dotnet/src/com/alipay/ams/api/request/notify/AlipayMeterAlertTriggeredNotify.cs
+  s_94b2027ac2a6d6::t_75e1a316be0eb1 1-9
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterActivateAlertResponse.cs
+  s_94b2027ac2a6d6::t_a1af44446dbe21 1-30
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterArchiveAlertResponse.cs
+  s_94b2027ac2a6d6::t_c5116e6c36f06d 1-30
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterCreateAlertResponse.cs
+  s_94b2027ac2a6d6::t_075178014bbe50 1-30
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterDeactivateAlertResponse.cs
+  s_94b2027ac2a6d6::t_4914e7ee328298 1-30
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterEventAdjustmentCreateResponse.cs
+  s_94b2027ac2a6d6::t_911f6e7919185f 1-44
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterEventCreateResponse.cs
+  s_94b2027ac2a6d6::t_4fd9b622b6670a 1-30
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterEventSummaryInquireListResponse.cs
+  s_94b2027ac2a6d6::t_25ec3f4584c99f 1-30
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterInquireAlertDetailResponse.cs
+  s_94b2027ac2a6d6::t_cd3d483db47217 1-28
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipayMeterInquireAlertListResponse.cs
+  s_94b2027ac2a6d6::t_2cfaabf3ca871c 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b5677668ccc05431f7999ea9846f0e40eea7d80b",
+  "prompts": {},
+  "sessions": {
+    "s_94b2027ac2a6d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ab01-7d6a-7d11-9675-a8a3d6aa99f3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
