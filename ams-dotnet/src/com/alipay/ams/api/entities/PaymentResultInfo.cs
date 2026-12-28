@@ -47,10 +47,6 @@ public class PaymentResultInfo
             this.RefundOnAuthorizationAvailable = refundOnAuthorizationAvailable;
         }
 
-            /// <summary>
-            /// Stable fingerprint for the same card and merchant: 64 lowercase hexadecimal characters. Returned on success when card details are available; otherwise omitted, never null.
-            /// </summary>
-            [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
             public string Fingerprint { get; set; }
             public string IssuerName { get; set; }
             public string RefusalCodeRaw { get; set; }
