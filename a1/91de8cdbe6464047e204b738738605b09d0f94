@@ -1,0 +1,18 @@
+ams-dotnet/src/com/alipay/ams/api/entities/BatchPaymentOrder.cs
+  h_1d8ed0d44d1cfd 1-37
+ams-dotnet/src/com/alipay/ams/api/request/pay/AlipayBatchCreatePaymentSessionRequest.cs
+  h_1d8ed0d44d1cfd 1-45
+ams-dotnet/src/com/alipay/ams/api/response/pay/AlipayBatchCreatePaymentSessionResponse.cs
+  h_1d8ed0d44d1cfd 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a191de8cdbe6464047e204b738738605b09d0f94",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
