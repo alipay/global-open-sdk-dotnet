@@ -1,0 +1,44 @@
+ams-dotnet/src/com/alipay/ams/api/entities/InlineCreatedSubscription.cs
+  h_1d8ed0d44d1cfd 1-53
+ams-dotnet/src/com/alipay/ams/api/entities/InlineCreatedSubscriptionItem.cs
+  h_1d8ed0d44d1cfd 1-29
+ams-dotnet/src/com/alipay/ams/api/entities/InlinePaySubscription.cs
+  h_1d8ed0d44d1cfd 1-62
+ams-dotnet/src/com/alipay/ams/api/entities/InlineSubscriptionAddress.cs
+  h_1d8ed0d44d1cfd 1-41
+ams-dotnet/src/com/alipay/ams/api/entities/InlineSubscriptionCustomerDetails.cs
+  h_1d8ed0d44d1cfd 1-27
+ams-dotnet/src/com/alipay/ams/api/entities/InlineSubscriptionPriceItem.cs
+  h_1d8ed0d44d1cfd 1-30
+ams-dotnet/src/com/alipay/ams/api/entities/InlineSubscriptionTrialSettings.cs
+  h_1d8ed0d44d1cfd 1-29
+ams-dotnet/src/com/alipay/ams/api/entities/SubscriptionRetryConfig.cs
+  h_1d8ed0d44d1cfd 1-34
+ams-dotnet/src/com/alipay/ams/api/entities/SubscriptionRetryGroup.cs
+  h_1d8ed0d44d1cfd 1-28
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipaySubscriptionSettingsInquireRetrySettingRequest.cs
+  h_1d8ed0d44d1cfd 1-22
+ams-dotnet/src/com/alipay/ams/api/request/billing/AlipaySubscriptionSettingsUpdateRetrySettingRequest.cs
+  h_1d8ed0d44d1cfd 1-29
+ams-dotnet/src/com/alipay/ams/api/request/pay/AlipayPayRequest.cs
+  h_1d8ed0d44d1cfd 17,52,88
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipaySubscriptionSettingsInquireRetrySettingResponse.cs
+  h_1d8ed0d44d1cfd 1-30
+ams-dotnet/src/com/alipay/ams/api/response/billing/AlipaySubscriptionSettingsUpdateRetrySettingResponse.cs
+  h_1d8ed0d44d1cfd 1-30
+ams-dotnet/src/com/alipay/ams/api/response/pay/AlipayPayResponse.cs
+  h_1d8ed0d44d1cfd 15,49-50,85-86
+ams-dotnet/templates/modelGeneric.mustache
+  h_1d8ed0d44d1cfd 21-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aa8a417ac956fa574b1b9a2b41315052adcf8068",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
