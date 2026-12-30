@@ -1,0 +1,33 @@
+ams-dotnet/src/com/alipay/ams/api/entities/AccountRiskCustomer.cs
+  s_d3d3450b07fecf::t_83e90eeae55bac 1-33
+ams-dotnet/src/com/alipay/ams/api/entities/AccountRiskEnv.cs
+  s_d3d3450b07fecf::t_18f02920ee33ba 1-29
+ams-dotnet/src/com/alipay/ams/api/entities/AccountRiskSignal.cs
+  s_d3d3450b07fecf::t_f30172b8f7b851 1-29
+ams-dotnet/src/com/alipay/ams/api/entities/MerchantSubscriptionInfo.cs
+  s_d3d3450b07fecf::t_ef12bf658cf0ea 9-10,16,19-22,26-29
+ams-dotnet/src/com/alipay/ams/api/request/risk/AlipayRiskAccountDecideRequest.cs
+  s_d3d3450b07fecf::t_850e3f4e8674a2 1-35
+ams-dotnet/src/com/alipay/ams/api/request/risk/AlipayRiskSendAccountResultRequest.cs
+  s_d3d3450b07fecf::t_edf474ec89d9c5 1-31
+ams-dotnet/src/com/alipay/ams/api/response/risk/AlipayRiskAccountDecideResponse.cs
+  s_d3d3450b07fecf::t_4e0c99b392918a 1-30
+ams-dotnet/src/com/alipay/ams/api/response/risk/AlipayRiskSendAccountResultResponse.cs
+  s_d3d3450b07fecf::t_d366967ebe4e26 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a783cdbc310336dd5ae7871285f7992b0373c43f",
+  "prompts": {},
+  "sessions": {
+    "s_d3d3450b07fecf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba67-fdc1-7882-aad0-9c4228c22378",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}

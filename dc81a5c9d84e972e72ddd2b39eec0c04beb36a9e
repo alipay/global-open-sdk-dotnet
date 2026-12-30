@@ -1,0 +1,18 @@
+ams-dotnet/src/com/alipay/ams/api/entities/AccountBalance.cs
+  h_1d8ed0d44d1cfd 27
+ams-dotnet/src/com/alipay/ams/api/entities/CreditPayPlan.cs
+  h_1d8ed0d44d1cfd 28
+ams-dotnet/src/com/alipay/ams/api/entities/Event.cs
+  h_1d8ed0d44d1cfd 24-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "dc81a5c9d84e972e72ddd2b39eec0c04beb36a9e",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
