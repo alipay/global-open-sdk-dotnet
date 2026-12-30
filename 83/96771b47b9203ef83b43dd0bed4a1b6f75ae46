@@ -1,0 +1,14 @@
+ams-dotnet/src/com/alipay/ams/api/entities/ErrorEvent.cs
+  h_1d8ed0d44d1cfd 12-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8396771b47b9203ef83b43dd0bed4a1b6f75ae46",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
