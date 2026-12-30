@@ -1,6 +1,6 @@
 # Antom SDK for .NET
 
-Latest release: **2.4.10**
+Latest release: **2.4.11**
 
 ## Installation
 
